@@ -1,10 +1,13 @@
 import java.util.Arrays;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-
 /**
- * Main
+ * CS 361 HW 1
+ *
+ * Class describes an implementation of in place insertion sort using a key to
+ * iterate through each value
+ * The resulting array will be sorted in descending order.
+ *
+ * @author Kiana Tarter
  */
 public class Main {
     public static void main(String[] args) {
